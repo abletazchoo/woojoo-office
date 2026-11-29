@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>후추 본부 · Woojoo Office</title>
+<meta name="description" content="후추가 매일 아침 채워 주는 5개 파트 미니어처 오피스 대시보드">
+<meta name="theme-color" content="#F7F3EB">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="후추 본부">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="icon" href="assets/favicon.png" sizes="64x64">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <img class="mark" src="assets/icon-180.png" alt="후추" width="44" height="44">
+    <div class="titles">
+      <h1 id="appTitle">후추 본부</h1>
+      <p id="appSub">5개 파트 가동 중</p>
+    </div>
+    <div class="snapshot" id="snapshot"><span class="sdot"></span>SNAPSHOT · 11.29</div>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="파트 이동"></nav>
+
+  <main class="view" id="view">
+    <div class="loading">
+      <div class="spinner"></div>
+      <p>본부 문 여는 중…</p>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <p class="foot-line"><span class="foot-dot"></span><span id="footUpdated">마지막 갱신 —</span></p>
+    <p class="foot-note" id="footNote"></p>
+  </footer>
+</div>
+<noscript><p style="padding:24px;font-family:sans-serif">자바스크립트를 켜야 대시보드가 열려요.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
