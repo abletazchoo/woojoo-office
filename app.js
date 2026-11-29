@@ -61,7 +61,8 @@
   function metaHTML(item, withDateTag) {
     var bits = [];
     if (withDateTag && item.tag) bits.push(esc(item.tag));
-    if (item.m) bits.push(esc(item.m));
+    var m = item.m || item.meta;
+    if (m) bits.push(esc(m));
     if (!bits.length) return "";
     return '<p class="im">' + bits.join(" · ") + "</p>";
   }
@@ -78,7 +79,7 @@
     tabsEl.innerHTML = state.data.parts.map(function (p) {
       var sel = p.id === activeId ? ' aria-selected="true"' : ' aria-selected="false"';
       return '<button class="tab" type="button" role="tab"' + sel +
-        ' data-part="' + esc(p.id) + '"><span class="em">' + esc(p.emoji) + "</span>" + esc(p.label) + "</button>";
+        ' data-part="' + esc(p.id) + '"><span class="em">' + esc(p.emoji) + "</span>" + esc(p.tab || p.label) + "</button>";
     }).join("");
     var btn = tabsEl.querySelector('[data-part="' + activeId + '"]');
     if (btn) {
