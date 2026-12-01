@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="icon" href="assets/favicon.png" sizes="64x64">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="style.css?v=20261129c">
+<link rel="stylesheet" href="style.css?v=20261201a">
 </head>
 <body>
 <div class="app">
@@ -37,11 +37,32 @@
   </main>
 
   <footer class="foot">
+    <button class="restorebtn" id="restoreBtn" type="button" hidden></button>
     <p class="foot-line"><span class="foot-dot"></span><span id="footUpdated">마지막 갱신 —</span></p>
     <p class="foot-note" id="footNote"></p>
   </footer>
 </div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span>삭제했어요</span>
+  <button type="button" id="toastUndo">실행 취소</button>
+</div>
+
+<div class="sheetwrap" id="sheetWrap" hidden>
+  <div class="sheet-backdrop" data-sheet-close></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-grab"></div>
+    <div class="sheethead">
+      <h4 id="sheetTitle">삭제한 항목</h4>
+      <button type="button" data-sheet-close>닫기</button>
+    </div>
+    <ul class="sheetlist" id="sheetList"></ul>
+    <div class="sheetactions">
+      <button type="button" id="restoreAll">전체 복원</button>
+    </div>
+  </div>
+</div>
 <noscript><p style="padding:24px;font-family:sans-serif">자바스크립트를 켜야 대시보드가 열려요.</p></noscript>
-<script src="app.js?v=20261129c"></script>
+<script src="app.js?v=20261201a"></script>
 </body>
 </html>
