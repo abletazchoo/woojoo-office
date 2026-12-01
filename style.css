@@ -180,7 +180,7 @@ body{
 
 /* ---------- delete button (숨김) ---------- */
 .del{
-  flex:none;align-self:center;width:28px;height:28px;margin:-2px -6px -2px -2px;
+  flex:none;align-self:center;width:32px;height:32px;margin:-3px -8px -3px -3px;
   display:grid;place-items:center;padding:0;border:0;border-radius:50%;
   background:transparent;color:#C3B6A2;cursor:pointer;
   transition:background .16s ease,color .16s ease,transform .12s ease;
