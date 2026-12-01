@@ -396,13 +396,13 @@
       if (!armAll) {
         armAll = true;
         all.classList.add("armed");
-        all.textContent = "한 번 더 누르면 전체 복원";
+        all.textContent = "정말 전체 복원할까요?";
         if (armAllTimer) clearTimeout(armAllTimer);
         armAllTimer = setTimeout(function () {
           armAll = false;
           var b = $("restoreAll");
           if (b) { b.classList.remove("armed"); b.textContent = "전체 복원"; }
-        }, 3000);
+        }, 6000);
         return;
       }
       if (armAllTimer) { clearTimeout(armAllTimer); armAllTimer = null; }
